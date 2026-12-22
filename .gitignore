@@ -1,0 +1,59 @@
+# Unity (github/gitignore Unity.gitignore temel alındı)
+.utmp/
+/[Ll]ibrary/
+/[Tt]emp/
+/[Oo]bj/
+/[Bb]uild/
+/[Bb]uilds/
+/[Ll]ogs/
+/[Uu]ser[Ss]ettings/
+/[Mm]emoryCaptures/
+/[Rr]ecordings/
+*.log
+*.blend1
+*.blend1.meta
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.user
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Derleme çıktıları (APK itch.io ve Releases'tan dağıtılıyor)
+/Pusula/
+*.apk
+*.aab
+*_BurstDebugInformation_DoNotShip/
+*_BackUpThisFolder_ButDontShipItWithYourGame/
+
+# Üçüncü taraf içerik: lisansları herkese açık depoda yeniden dağıtıma izin vermiyor
+# veya doğrulanmadı. Projeyi açmak için README'deki "Gerekli paketler" bölümüne bakın.
+/Assets/Starter Assets/
+/Assets/Starter Assets.meta
+/Assets/Pirate/
+/Assets/Pirate.meta
+/Assets/Animations/
+/Assets/Animations.meta
+/Assets/Vize/
+/Assets/Vize.meta
+/Assets/Sesler/
+/Assets/Sesler.meta
+/Assets/Materials/28-portbase/
+/Assets/Materials/28-portbase.meta
+/Assets/Materials/IslandModels/
+/Assets/Materials/IslandModels.meta
+/Assets/Materials/LimanModels/
+/Assets/Materials/LimanModels.meta
+/Assets/TutorialInfo/
+/Assets/TutorialInfo.meta
