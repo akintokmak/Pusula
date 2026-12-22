@@ -3,7 +3,7 @@
 [![Unity Version](https://img.shields.io/badge/Unity-6000.3-black.svg?logo=unity)](#)
 [![Language](https://img.shields.io/badge/Language-C%23-blue.svg)](#)
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84.svg?logo=android&logoColor=white)](#)
-[![Play on itch.io](https://img.shields.io/badge/Play_on-itch.io-FA5C5C.svg?logo=itch.io&logoColor=white)](https://reggie45.itch.io/pusula)
+[![Download APK](https://img.shields.io/badge/Download-APK-2EA44F.svg?logo=github&logoColor=white)](https://github.com/akintokmak/Pusula/releases/latest/download/Pusula.apk)
 
 ![Pusula](Docs/kapak.jpg)
 
@@ -47,9 +47,9 @@
 
 ## 🚀 Installation & How to Play
 
-🎮 **[Download the APK on itch.io](https://reggie45.itch.io/pusula)**
+📥 **[Download Pusula.apk](https://github.com/akintokmak/Pusula/releases/latest/download/Pusula.apk)** (Android, ~700 MB)
 
-1. Download `Pusula.apk` from itch.io or from the **Releases** tab.
+1. Download `Pusula.apk` from the link above or from the **[Releases](https://github.com/akintokmak/Pusula/releases)** tab.
 2. Open it on your Android phone and allow installing from unknown sources if asked.
 3. Start the game, put on headphones and follow the compass.
 
@@ -106,9 +106,9 @@ Without them the scripts compile, but the scenes show missing models and sounds.
 
 ## 🚀 Kurulum ve Nasıl Oynanır
 
-🎮 **[APK'yı itch.io üzerinden indir](https://reggie45.itch.io/pusula)**
+📥 **[Pusula.apk dosyasını indir](https://github.com/akintokmak/Pusula/releases/latest/download/Pusula.apk)** (Android, ~700 MB)
 
-1. `Pusula.apk` dosyasını itch.io'dan ya da **Releases** sekmesinden indirin.
+1. `Pusula.apk` dosyasını yukarıdaki linkten ya da **[Releases](https://github.com/akintokmak/Pusula/releases)** sekmesinden indirin.
 2. Android telefonunuzda açın; sorulursa bilinmeyen kaynaklardan yüklemeye izin verin.
 3. Oyunu başlatın, kulaklığınızı takın ve pusulayı takip edin.
 
