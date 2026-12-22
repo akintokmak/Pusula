@@ -65,7 +65,6 @@ This repository contains the game's own code, scenes, UI and settings. Third-par
 Without them the scripts compile, but the scenes show missing models and sounds.
 
 ## 🙏 Credits
-* **Development:** Akın Tokmak
 * **Characters and animations:** Mixamo (Adobe), Pirate character pack (Unity Asset Store), Starter Assets – Third Person (Unity)
 * **Port crew (Sketchfab, CC BY 4.0):** Female and Male Ramp Worker – Swissport Academy · Pete – drifter33 · Worker talk animation – Bazsi1986 · Low-poly Construction workers – jungle_jim · KSB Worker – edouard77 · Construction Worker – Mmmighty_Atom · Forklift with Rig – danorzc
 * **Environment:** pirate island and port models from Sketchfab and the Unity Asset Store
@@ -125,7 +124,6 @@ Bu depo oyunun kendi kodunu, sahnelerini, arayüzünü ve ayarlarını içerir. 
 Bunlar olmadan kodlar derlenir, ama sahnelerde modeller ve sesler eksik görünür.
 
 ## 🙏 Emeği Geçenler
-* **Geliştirme:** Akın Tokmak
 * **Karakterler ve animasyonlar:** Mixamo (Adobe), Pirate karakter paketi (Unity Asset Store), Starter Assets – Third Person (Unity)
 * **Liman kadrosu (Sketchfab, CC BY 4.0):** yukarıdaki İngilizce listeyle aynı
 * **Çevre:** Sketchfab ve Unity Asset Store'dan korsan adası ve liman modelleri
